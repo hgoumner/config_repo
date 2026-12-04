@@ -76,6 +76,10 @@ disable = [
 pythonVersion = "3.11"
 typeCheckingMode = "strict"
 
+include = ["src/main/python"]
+venvPath = "/home/dev/.conda/envs"
+venv = "XXX"
+extraPaths = ["src/main/python"]
 exclude = [
   ".mypy_cache",
   "**/__pycache__",
